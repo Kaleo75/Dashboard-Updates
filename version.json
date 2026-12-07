@@ -1,11 +1,12 @@
 {
-  "version": "20261207.1527",
-  "url": "bundles/20261207.1527.zip",
-  "minNative": "1.3",
+  "version": "20261207.1545",
+  "url": "bundles/20261207.1545.zip",
+  "checksum": "2d8ab060ed9784d63f8f2e6dfb042fd526009d22bfe547d90701c7161adbdd93",
+  "minNative": "1.4",
   "apk": {
-    "versionName": "1.3",
-    "versionCode": 4,
-    "url": "apk/home-dashboard-1.3.apk",
-    "sha256": "f5a4d30b576a5eb0c6c0574d07526c30cee12514ad8d2a8b72b7941236fa5df6"
+    "versionName": "1.4",
+    "versionCode": 5,
+    "url": "apk/home-dashboard-1.4.apk",
+    "sha256": "2f150824ef3f0c79407d437bfa55b6070387a48ece20988db2412e44166802a4"
   }
 }
